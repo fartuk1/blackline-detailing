@@ -1,0 +1,241 @@
+﻿<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blackline Detailing — уход за кузовом и салоном автомобиля.">
+  <title>Blackline Detailing</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="comparison.js" defer></script>
+  <script src="car-selector.js" defer></script>
+  <script src="booking.js" defer></script>
+  <script src="booking-dropdowns.js" defer></script>
+  <script src="studio.js" defer></script>
+  <script src="navigation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">BLACKLINE DETAILING</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Открыть меню" hidden>
+        <span aria-hidden="true">☰</span>
+      </button>
+      <div class="site-menu" id="site-menu">
+        <nav aria-label="Основная навигация">
+          <a href="#top">Главная</a>
+          <a href="#services">Услуги</a>
+          <a href="#studio">О студии</a>
+          <a href="#contacts">Контакты</a>
+        </nav>
+        <a class="button header-book" href="#booking">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Blackline <span>Detailing</span></h1>
+          <p>Детейлинг кузова и салона автомобиля.</p>
+          <a class="button" href="#services">Смотреть услуги <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-car">
+          <img src="porsche-911-gt3-rs.png" alt="Чёрный Porsche 911 GT3 RS, вид спереди в три четверти" width="896" height="535" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="services">
+      <h2>Услуги</h2>
+      <p>Цены и фотографии демонстрационные. Откройте карточку, чтобы сравнить изображения до и после обработки.</p>
+      <ul class="services">
+        <li>
+          <img class="service-cover" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="" loading="lazy">
+          <h3>Полировка кузова</h3>
+          <p>Восстановление блеска лакокрасочного покрытия.</p>
+          <p class="service-price">от 8 000 ₽</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" aria-expanded="false" aria-controls="service-details" data-service="comparison-polishing" disabled>Подробнее</button>
+            <a class="service-toggle service-book" href="#booking" data-booking-service="8000">Записаться</a>
+          </div>
+        </li>
+        <li>
+          <img class="service-cover" src="https://images.pexels.com/photos/13407328/pexels-photo-13407328.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="" loading="lazy">
+          <h3>Химчистка салона</h3>
+          <p>Глубокая очистка сидений, ковров и отделки.</p>
+          <p class="service-price">от 6 000 ₽</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" aria-expanded="false" aria-controls="service-details" data-service="comparison-interior" disabled>Подробнее</button>
+            <a class="service-toggle service-book" href="#booking" data-booking-service="6000">Записаться</a>
+          </div>
+        </li>
+        <li>
+          <img class="service-cover" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="" loading="lazy">
+          <h3>Защита кузова</h3>
+          <p>Нанесение защитных составов на кузов автомобиля.</p>
+          <p class="service-price">от 12 000 ₽</p>
+          <div class="service-actions">
+            <button class="service-toggle" type="button" aria-expanded="false" aria-controls="service-details" data-service="comparison-protection" disabled>Подробнее</button>
+            <a class="service-toggle service-book" href="#booking" data-booking-service="12000">Записаться</a>
+          </div>
+        </li>
+      </ul>
+      <div class="service-details" id="service-details" inert>
+        <div class="service-details-inner">
+          <div id="comparison-polishing" hidden>
+            <h3>Полировка кузова</h3>
+            <div class="comparison-frame">
+              <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Автомобиль BMW, вид спереди" loading="lazy">
+              <img class="comparison-before" src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="" loading="lazy">
+              <span class="comparison-label label-before" aria-hidden="true">До</span>
+              <span class="comparison-label label-after" aria-hidden="true">После</span>
+              <span class="comparison-divider" aria-hidden="true"><span>↔</span></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Доля изображения до обработки, полировка кузова" disabled>
+            </div>
+          </div>
+          <div id="comparison-interior" hidden>
+            <h3>Химчистка салона</h3>
+            <div class="comparison-frame">
+              <img src="https://images.pexels.com/photos/13407328/pexels-photo-13407328.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="Салон автомобиля и кожаный руль" loading="lazy">
+              <img class="comparison-before" src="https://images.pexels.com/photos/13407328/pexels-photo-13407328.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1000" alt="" loading="lazy">
+              <span class="comparison-label label-before" aria-hidden="true">До</span>
+              <span class="comparison-label label-after" aria-hidden="true">После</span>
+              <span class="comparison-divider" aria-hidden="true"><span>↔</span></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Доля изображения до обработки, химчистка салона" disabled>
+            </div>
+          </div>
+          <div id="comparison-protection" hidden>
+            <h3>Защита кузова</h3>
+            <div class="comparison-frame">
+              <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Автомобиль Porsche, вид сбоку" loading="lazy">
+              <img class="comparison-before" src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="" loading="lazy">
+              <span class="comparison-label label-before" aria-hidden="true">До</span>
+              <span class="comparison-label label-after" aria-hidden="true">После</span>
+              <span class="comparison-divider" aria-hidden="true"><span>↔</span></span>
+              <input type="range" min="0" max="100" value="50" aria-label="Доля изображения до обработки, защита кузова" disabled>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section studio" id="studio" aria-labelledby="studio-title">
+      <div class="studio-layout">
+        <figure class="studio-photo">
+          <img src="https://images.pexels.com/photos/35149474/pexels-photo-35149474.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1200" alt="Мастер полирует кузов автомобиля в детейлинг-мастерской" width="1200" height="1800" loading="lazy">
+          <figcaption>Иллюстративное фото</figcaption>
+        </figure>
+        <div class="studio-copy">
+          <p class="studio-brand">BLACKLINE DETAILING</p>
+          <h2 id="studio-title">Совершенство в каждой детали</h2>
+          <p>Мы начинаем с оценки состояния автомобиля. Подбираем уход под его материалы и ваши задачи, а перед выдачей проверяем, как выглядит кузов и салон.</p>
+          <ul class="studio-benefits">
+            <li><span aria-hidden="true">◇</span>Премиальные материалы</li>
+            <li><span aria-hidden="true">⌖</span>Внимание к деталям</li>
+            <li><span aria-hidden="true">◎</span>Индивидуальный подход</li>
+            <li><span aria-hidden="true">✓</span>Контроль качества</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="booking" aria-labelledby="booking-title">
+      <h2 id="booking-title">Онлайн-запись</h2>
+      <p>Заполните форму, чтобы сформировать демонстрационную заявку.</p>
+      <form class="booking-form">
+        <label>Услуга
+          <select id="booking-service" required>
+            <option value="">Выберите услугу</option>
+            <option value="8000">Полировка кузова</option>
+            <option value="6000">Химчистка салона</option>
+            <option value="12000">Защита кузова</option>
+          </select>
+        </label>
+        <label>Имя клиента
+          <input type="text" autocomplete="name" required>
+        </label>
+        <label>Номер телефона
+          <input id="booking-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+7 (900) 000-00-00" required>
+        </label>
+        <fieldset class="car-selector booking-wide">
+          <legend>Автомобиль</legend>
+          <p id="car-catalog-status" role="status"></p>
+          <label class="car-file" hidden>Открыть файл cars.json
+            <input id="car-file" type="file" accept=".json,application/json">
+          </label>
+          <label class="car-manual-toggle"><input id="car-manual" type="checkbox" checked> Указать автомобиль вручную</label>
+          <div class="car-fields" id="car-catalog" hidden>
+            <div class="car-search-field"><label for="car-make">Марка</label>
+              <div class="car-combobox">
+                <input id="car-make" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="car-makes" autocomplete="off" required disabled>
+                <ul class="car-menu" id="car-makes" role="listbox" aria-label="Марки" hidden></ul>
+              </div>
+            </div>
+            <div class="car-search-field"><label for="car-model">Модель</label>
+              <div class="car-combobox">
+                <input id="car-model" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="car-models" autocomplete="off" required disabled>
+                <ul class="car-menu" id="car-models" role="listbox" aria-label="Модели" hidden></ul>
+              </div>
+            </div>
+            <label>Год выпуска
+              <select id="car-year" disabled></select>
+            </label>
+            <label>Тип кузова
+              <select id="car-body" disabled></select>
+            </label>
+          </div>
+          <div id="car-manual-fields">
+            <label>Марка, модель, год и кузов
+              <input id="car-manual-value" type="text" placeholder="Например, Porsche 911, 2022, купе" required>
+            </label>
+          </div>
+          
+        </fieldset>
+        <label class="booking-wide"><span class="booking-comment-label">Комментарий <span>(необязательно)</span></span>
+          <textarea rows="3"></textarea>
+        </label>
+        <div class="booking-actions booking-wide">
+          <div>Предварительная стоимость
+            <output for="booking-service" id="booking-price">Выберите услугу</output>
+          </div>
+          <button class="button" type="submit" disabled>Оставить заявку</button>
+        </div>
+        <p class="booking-status booking-wide" role="status"></p>
+      </form>
+    </section>
+
+    <section class="container section" id="contacts" aria-labelledby="contacts-title">
+      <h2 id="contacts-title">Контакты</h2>
+      <p>Демонстрационные контактные данные.</p>
+      <div class="contact-panel">
+        <dl class="contact-details">
+          <div><dt>Телефон</dt><dd>+7 (000) 000-00-00</dd></div>
+          <div><dt>Адрес студии</dt><dd>Москва, ул. Демо, 10</dd></div>
+          <div><dt>Режим работы</dt><dd>Ежедневно, 10:00–20:00</dd></div>
+        </dl>
+        <a class="button contact-telegram" href="https://telegram.org/">Telegram <span aria-hidden="true">↗</span></a>
+        <small>Демонстрационная кнопка ведёт на сайт Telegram.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top">BLACKLINE DETAILING</a>
+      <nav aria-label="Навигация в подвале">
+        <a href="#top">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#studio">О студии</a>
+        <a href="#booking">Записаться</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer-credits">
+        <small>© 2026 BLACKLINE DETAILING</small>
+        <small>Данные каталога: <a href="https://github.com/gor3a/vehicle-makes-models">vehicle-makes-models</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a>. Характеристики двигателей исключены.</small>
+        <small class="image-credit"><a href="https://wallpapers.com/png/black-porsche-png-05062024-yde51poutcxybs5q.html">Изображение: vrednucka / Wallpapers.com</a></small>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
